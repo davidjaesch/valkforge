@@ -9,7 +9,7 @@ Dein Feedback wird zu Code — automatisch.
 ValkForge verwandelt Nutzerfeedback in Pull Requests. Gestaffelte Autonomie sorgt dafür, dass einfache Änderungen sofort umgesetzt werden und kritische Bereiche geschützt bleiben.
 
 ### CTA Button
-Jetzt kostenlos starten — keine Kreditkarte nötig
+Jetzt starten
 
 ## Features
 
