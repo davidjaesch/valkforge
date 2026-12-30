@@ -1,0 +1,40 @@
+# ValkForge Tier-Manifest
+# Ordnet Dateipfade den Änderungsebenen T0-T4 zu.
+# Die höchste berührte Ebene einer Änderung bestimmt den Tier.
+
+tiers:
+  T0:  # Content/Texte/Styling — voll autonom
+    - "src/content/**"
+    - "public/locales/**"
+    - "**/*.css"
+    - "tailwind.config.*"
+    - "public/images/**"
+
+  T1:  # UI/UX-Komponenten — Agent + 1 Reviewer
+    - "src/components/**"
+    - "src/pages/**"
+    - "src/app/**"
+    - "src/layouts/**"
+    - "src/styles/**"
+
+  T2:  # Client-Logik/BFF — Dev-Review Pflicht
+    - "src/lib/**"
+    - "src/hooks/**"
+    - "src/middleware/**"
+    - "src/utils/**"
+    - "src/store/**"
+
+  T3:  # Backend/Business-Logik/API — Dev + Architekt
+    - "src/api/**"
+    - "src/server/**"
+    - "prisma/schema.prisma"
+    - "src/services/**"
+    - "src/models/**"
+
+  T4:  # Daten/Schema/Infra/Security — nur Vorschlag
+    - "infra/**"
+    - "docker-compose.*"
+    - "migrations/**"
+    - ".github/**"
+    - "Dockerfile*"
+    - ".env*"
