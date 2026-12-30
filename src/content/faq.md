@@ -10,7 +10,7 @@ Jede Änderung durchläuft CI/CD-Tests. Ab Tier 2 ist menschlicher Review Pflich
 ValkForge ist framework-agnostisch. Es funktioniert mit jedem Projekt, das auf GitHub gehostet ist.
 
 ## Was kostet ValkForge?
-Es gibt einen kostenlosen Tier für Einzelentwickler. Pro und Enterprise bieten mehr Features und Support.
+ValkForge ist kostenlos fuer Open-Source-Projekte.
 
 ## Kann ich ValkForge selbst hosten?
 Ja, im Enterprise-Plan ist Self-Hosting verfügbar.
