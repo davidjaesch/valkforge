@@ -1,0 +1,29 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "features": "Funktionen",
+    "pricing": "Preise",
+    "docs": "Dokumentation",
+    "login": "Anmelden",
+    "signup": "Registrieren"
+  },
+  "hero": {
+    "headline": "Dein Feedback wird zu Code — automatisch.",
+    "subheadline": "ValkForge verwandelt Nutzerfeedback in Pull Requests.",
+    "cta": "Jetzt kostenlos starten — keine Kreditkarte nötig"
+  },
+  "features": {
+    "triage_title": "Intelligente Triage",
+    "triage_desc": "Jedes Feedback wird automatisch klassifiziert.",
+    "autonomy_title": "Gestaffelte Autonomie",
+    "autonomy_desc": "Von vollautomatisch bis Review-Pflicht.",
+    "audit_title": "Transparenter Audit-Trail",
+    "audit_desc": "Jede Änderung wird dokumentiert."
+  },
+  "footer": {
+    "copyright": "© 2026 ValkForge. Alle Rechte vorbehalten.",
+    "privacy": "Datenschutz",
+    "terms": "AGB",
+    "imprint": "Impressum"
+  }
+}
